@@ -7,7 +7,7 @@ team_collaborator: false
 
 
 title: Pamela Claure
-description: PhD student
+description: MS Student
 lastname: Claure        
 publications: 'author^=*Claure'
 
@@ -16,7 +16,7 @@ teaser: >
 
 profile:
     name: Pamela Claure
-    position: Doctoral Student 
+    position: Master's Student 
     align: right
     image: PLCG_profile.jpg
     role: 
@@ -29,7 +29,7 @@ profile:
         Logan, UT
 ---
 
-I am a PhD student at Utah Water Research Laboratory. My research focus in development modelling systems to improver water management in the Great Salt Lake basin.
+I am an MS student at Utah Water Research Laboratory. My research focus in development modelling systems to improver water management in the Great Salt Lake basin.
 
 
 ## Short Bio
