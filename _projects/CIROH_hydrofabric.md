@@ -4,7 +4,7 @@ title: Hydrofabric Enhancement
 description: "CIROH: Advance water management-hydrologic model coupling to improve hydrologic forecasting in managed watersheds"
 img: assets/img/projects/extended_hydrofabric.png
 importance: 1
-category: Active
+category: Completed
 related_publications: false
 toc_sections:
   - id: summary

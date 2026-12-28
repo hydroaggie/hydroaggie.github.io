@@ -4,7 +4,7 @@ title: Coupled Human-Water System
 description: "Advance the representation of groundwater in a water management system model"
 img: assets/img/projects/BearRiver.jpeg
 importance: 1
-category: Active
+category: Completed
 ---
 
 ## Summary
