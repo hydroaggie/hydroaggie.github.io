@@ -583,7 +583,7 @@ ninja.data = [{
               window.location.href = "/members/Jihad_Othman";
             },},{id: "members-pamela-claure",
           title: 'Pamela Claure',
-          description: "PhD student",
+          description: "MS Student",
           section: "Members",handler: () => {
               window.location.href = "/members/Pamela_Claure";
             },},{id: "members-pin-shuai",
@@ -648,6 +648,12 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-congratulations-to-jihad-othman-on-publishing-his-first-paper-in-water-resources-research-clap",
           title: 'Congratulations to Jihad Othman on publishing his first paper in Water Resources Research!...',
+          description: "",
+          section: "News",},{id: "news-congratulations-to-pamela-claure-on-successfully-defending-her-ms-thesis-congratulations",
+          title: 'Congratulations to Pamela Claure on successfully defending her MS thesis! :congratulations:',
+          description: "",
+          section: "News",},{id: "news-congratulations-to-collins-stephenson-on-successfully-defending-his-ms-thesis-congratulations",
+          title: 'Congratulations to Collins Stephenson on successfully defending his MS thesis! :congratulations:',
           description: "",
           section: "News",},{id: "projects-hydrofabric-enhancement",
           title: 'Hydrofabric Enhancement',
